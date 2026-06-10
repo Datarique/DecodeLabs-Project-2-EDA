@@ -1,4 +1,4 @@
-# DecodeLabs Project 2 - Exploratory Data Analysis
+# Project 2 - Exploratory Data Analysis
 
 ## Objective
 Analyze the dataset to identify patterns, trends and relationships using Exploratory Data Analysis (EDA).
